@@ -119,12 +119,29 @@ function App() {
       </main>
 
       {isLandingPage ? (
-        <footer></footer>
+        <footer className="relative">
+          <p className="absolute bottom-8 inset-x-0 text-center text-sm text-white/80">
+            Made by{" "}
+            <a
+              href="https://bonevane.dev"
+              className="text-white hover:underline underline-offset-4"
+            >
+              Bonevane (Rafay Ahmad)
+            </a>
+          </p>
+        </footer>
       ) : (
         <footer className="bg-white/70 backdrop-blur-md border-t border-gray-200 py-4">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <p className="text-center text-sm text-gray-500">
-              Infectious Network Flow &copy; {new Date().getFullYear()}
+              Infectious Network Flow &copy; {new Date().getFullYear()} &middot;
+              Made by{" "}
+              <a
+                href="https://bonevane.dev"
+                className="text-gray-700 hover:underline underline-offset-4"
+              >
+                Bonevane (Rafay Ahmad)
+              </a>
             </p>
           </div>
         </footer>
